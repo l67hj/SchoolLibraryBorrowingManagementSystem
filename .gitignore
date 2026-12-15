@@ -1,0 +1,18 @@
+
+# Maven build files
+target/
+
+# NetBeans files
+nbproject/private/
+build/
+dist/
+nbactions.xml
+
+# Compiled Java files
+*.class
+
+# Sensitive database configuration
+config.properties
+
+# IDE temporary files
+*.log

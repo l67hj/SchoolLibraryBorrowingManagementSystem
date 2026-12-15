@@ -1,0 +1,4 @@
+db.url=jdbc:sqlserver://localhost:1433;databaseName=SchoolLibrarySystem;encrypt=true;trustServerCertificate=true
+db.username=schoolLibrary_users
+db.password=library
+
